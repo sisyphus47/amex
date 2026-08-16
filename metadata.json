@@ -1,0 +1,6 @@
+{
+  "name": "Amex India Member App",
+  "description": "Personalised American Express India premium card experience centered on member value, spend analytics, rewards redemption, and benefits wallet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
